@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Sam Eujin</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">👨‍💻 <span>Sam&nbsp;Eujin</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a class="active" href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="page">
+    <header class="page-header">
+      <h1>Selected Projects</h1>
+      <p>A glimpse into the kind of systems I enjoy building.</p>
+    </header>
+
+    <section class="projects-grid">
+      <article class="project-card">
+        <h2>🏢 Enterprise Employee Platform</h2>
+        <p class="project-meta">Java · Spring Boot · React · MySQL</p>
+        <p>
+          End‑to‑end employee management platform with role‑based access, approval workflows,
+          and reporting dashboards. Designed with a layered architecture, DTO mapping, and
+          proper error handling between services.
+        </p>
+        <ul>
+          <li>Implemented REST APIs for employee, department & role management</li>
+          <li>Integrated React frontend with token‑based authentication (JWT)</li>
+          <li>Added audit logging and exportable reports for HR teams</li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <h2>🛒 E‑Commerce Backend Services</h2>
+        <p class="project-meta">Microservices · Spring Cloud · Messaging</p>
+        <p>
+          Backend for a small e‑commerce platform split into product, cart, order, and payment
+          services. Focused on reliability, clear service boundaries, and extensibility.
+        </p>
+        <ul>
+          <li>Designed microservice contracts and error‑handling strategy</li>
+          <li>Implemented asynchronous communication for order events</li>
+          <li>Documented APIs using OpenAPI / Swagger for frontend consumption</li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <h2>🌐 Developer Portfolio Framework</h2>
+        <p class="project-meta">HTML · CSS · Vanilla JS</p>
+        <p>
+          A reusable portfolio template aimed at developers who want a fast, content‑focused
+          site without heavy frameworks. Includes multi‑page navigation, responsive layout, and
+          clean semantics.
+        </p>
+        <ul>
+          <li>Built accessible components (nav, cards, buttons)</li>
+          <li>Optimised for quick load and simple deployment</li>
+          <li>Easy to extend with blogs, case studies, or a changelog</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Sam Eujin
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
